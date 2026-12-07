@@ -120,6 +120,19 @@
   <img src="./assets/stats.svg" width="410" alt="Public profile telemetry highlights for Aditya011-gif" />&nbsp;&nbsp;<a href="https://github.com/Aditya011-gif"><img src="https://streak-stats.demolab.com?user=Aditya011-gif&card_width=412&border_radius=12&disable_animations=true&background=0D111E&border=2A3556&ring=00F5D4&fire=FF3CAC&currStreakNum=FEE440&sideNums=00BBF9&currStreakLabel=52FFA8&sideLabels=C084FC&dates=94A3B8&stroke=2A3556" width="410" alt="GitHub Contribution Streak for Aditya011-gif" /></a>
 </p>
 
+<details>
+<summary><b>Contribution Grid Snake</b></summary>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Aditya011-gif/Aditya011-gif/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Aditya011-gif/Aditya011-gif/output/github-contribution-grid-snake.svg" />
+    <img src="https://raw.githubusercontent.com/Aditya011-gif/Aditya011-gif/output/github-contribution-grid-snake.svg" width="840" alt="GitHub contribution grid snake animation for Aditya011-gif" />
+  </picture>
+</p>
+
+</details>
+
 <br/>
 
 <p align="center">
