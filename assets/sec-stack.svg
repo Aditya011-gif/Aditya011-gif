@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="34" viewBox="0 0 840 34" role="img" aria-label="01 // Tech Stack">
+  <defs>
+    <linearGradient id="divStack" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F5D4"/>
+      <stop offset="55%" stop-color="#00BBF9"/>
+      <stop offset="100%" stop-color="#C084FC" stop-opacity="0.25"/>
+    </linearGradient>
+    <linearGradient id="pillStack" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F5D4"/>
+      <stop offset="100%" stop-color="#00BBF9"/>
+    </linearGradient>
+    <style>
+      .mono {
+        font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+      }
+    </style>
+  </defs>
+  <rect x="1" y="3" width="176" height="28" rx="14" fill="#0D111E" stroke="url(#pillStack)" stroke-width="1.5"/>
+  <circle cx="18" cy="17" r="3.5" fill="#00F5D4"/>
+  <text x="31" y="21" class="mono" font-size="12" font-weight="700">
+    <tspan fill="#00F5D4">01</tspan><tspan fill="#64748B"> // </tspan><tspan fill="#F8FAFC">TECH STACK</tspan>
+  </text>
+  <rect x="188" y="16" width="644" height="2" rx="1" fill="url(#divStack)"/>
+  <circle cx="836" cy="17" r="3" fill="#00BBF9"/>
+</svg>
